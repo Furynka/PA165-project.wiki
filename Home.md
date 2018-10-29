@@ -1,5 +1,5 @@
-# Wiki projektu do PA165 - Black Team
+# PA165 project wiki - Black Team
 
-## Popis:
+## Description:
 
-Systém umožňuje, všem přeživším nukleární apokalypsy, uchovávání informací o nestvůrách, místech, kde se dané nestvůry vyskytují, a všech dostupných zbraních. Administrátor systému má umožněno spravovat údaje o nestvůrách, místech a zbraních. Uživatel může zaznamenávat, které nestvůry se vyskytly v které oblasti a také, které zbraně byly proti jednotlivým nestvůrám nejúčinnější.
+System allows to store information about monsters, areas, where were these monsters spotted, and available weapons. Admin can manage monsters, areas and weapons. Ordinary user can store information about areas where were monsters spotted and what are the most efficient weapons against each monster.
