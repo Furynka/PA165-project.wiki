@@ -21,3 +21,10 @@
 | `/pa165/rest/monsters/create`            | POST   |
 | `/pa165/rest/monsters/update/{id}`        | POST   |
 | `/pa165/rest/monsters/{id}`              | DELETE |
+|||
+| `/pa165/rest/weapons`                   | GET    | Get all weapons    |
+| `/pa165/rest/weapons/{id}`              | PUT    | Update weapon      |
+| `/pa165/rest/weapons/{id}`              | DELETE | Delete weapon      |
+| `/pa165/rest/weapons`            | POST   | Create weapon      |
+| `/pa165/rest/weapons/{id}`              | GET    | Get weapon by id   |
+| `/pa165/rest/weapons/by_name/{name}` | GET    | Get weapon by name |
