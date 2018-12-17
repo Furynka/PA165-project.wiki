@@ -8,3 +8,10 @@
  `/pa165/rest/persons/findPerson/email`| GET
  `/pa165/rest/persons/changePassword`| POST
  `/pa165/rest/persons/update`| POST
+||||
+| `/pa165/rest/areas`                   | GET    | Get all areas    |
+| `/pa165/rest/areas/{id}`              | PUT    | Update area      |
+| `/pa165/rest/areas/{id}`              | DELETE | Delete area      |
+| `/pa165/rest/areas/create`            | POST   | Create area      |
+| `/pa165/rest/areas/{id}`              | GET    | Get area by id   |
+| `/pa165/rest/areas/findByName/{name}` | GET    | Get area by name |
