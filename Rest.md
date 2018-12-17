@@ -1,3 +1,5 @@
+For testing we used [postman](https://www.getpostman.com/) app
+
  PATH    | TYPE           
 -------- | --------------- 
  `/pa165/rest/persons/all`| GET  
