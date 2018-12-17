@@ -15,3 +15,9 @@
 | `/pa165/rest/areas/create`            | POST   | Create area      |
 | `/pa165/rest/areas/{id}`              | GET    | Get area by id   |
 | `/pa165/rest/areas/findByName/{name}` | GET    | Get area by name |
+|||
+| `/pa165/rest/monsters`                   | GET    |
+| `/pa165/rest/monsters/{id}`              | GET    |
+| `/pa165/rest/monsters/create`            | POST   |
+| `/pa165/rest/monsters/update/{id}`        | POST   |
+| `/pa165/rest/monsters/{id}`              | DELETE |
