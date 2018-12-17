@@ -5,7 +5,7 @@
  `/pa165/rest/persons/register`| POST
  `/pa165/rest/persons/delete/{id}`| DELETE
  `/pa165/rest/persons/findPerson/id/{id}`| GET
- `/pa165/rest/persons/findPerson/email`| GET
+ `/pa165/rest/persons/findPerson/email/?encodedEmail=x`| GET
  `/pa165/rest/persons/changePassword`| POST
  `/pa165/rest/persons/update`| POST
 ||||
