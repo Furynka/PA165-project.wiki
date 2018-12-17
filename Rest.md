@@ -24,7 +24,7 @@ For testing we used [postman](https://www.getpostman.com/) app
 | `/pa165/rest/monsters/update/{id}`        | POST   |
 | `/pa165/rest/monsters/{id}`              | DELETE |
 | `/pa165/rest/monsters/strongestMonster`  | GET    |
-| `/pa165/rest/monsters/monstersFromSameArea` | GET   |
+| `/pa165/rest/monsters/monstersFromSameArea` | POST  |
 |||
 | `/pa165/rest/weapons`                   | GET    | Get all weapons    |
 | `/pa165/rest/weapons/{id}`              | PUT    | Update weapon      |
