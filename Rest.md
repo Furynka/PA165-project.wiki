@@ -1,4 +1,4 @@
-For testing we used [postman](https://www.getpostman.com/) app
+For testing we used [postman](https://www.getpostman.com/) app and Chrome debugger
 
  PATH    | TYPE           
 -------- | --------------- 
