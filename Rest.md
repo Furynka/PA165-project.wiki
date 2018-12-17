@@ -9,7 +9,7 @@ For testing we used [postman](https://www.getpostman.com/) app and Chrome debugg
  `/pa165/rest/persons/findPerson/id/{id}`| GET
  `/pa165/rest/persons/findPerson/email/?encodedEmail=x`| GET
  `/pa165/rest/persons/changePassword`| POST
- `/pa165/rest/persons/update`| POST
+ `/pa165/rest/persons/update`| PUT
 ||||
 | `/pa165/rest/areas`                   | GET    | Get all areas    |
 | `/pa165/rest/areas/{id}`              | PUT    | Update area      |
